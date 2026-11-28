@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def get_coords_sorted(lst : list(list(int)), x : int) -> list((int, int))"
+function_signature: "def get_coords_sorted(lst : List[List[int]], x : int) -> List[Tuple[int, int]]"
 docstring: |
     You are given a 2 dimensional data, as a nested lists,
     which is similar to matrix, however, unlike matrices,
@@ -14,11 +14,11 @@ docstring: |
     Also, sort coordinates of the row by columns in descending order.
 test_cases:
   - input: [[[1,2,3,4,5,6], [1,2,3,4,1,6], [1,2,3,4,5,1]], 1]
-    output: [(0, 0), (1, 4), (1, 0), (2, 5), (2, 0)]
+    output: [[0, 0], [1, 4], [1, 0], [2, 5], [2, 0]]
   - input: [[], 1]
     output: []
   - input: [[[], [1], [1, 2, 3]], 3]
-    output: [(2, 2)]
+    output: [[2, 2]]
 -/
 -- end_def problem_details
 
@@ -78,9 +78,9 @@ sorry
 -- end_def implementation
 
 -- start_def test_cases
--- #test implementation "Hi" = "Hi"
--- #test implementation "hello" = "ehllo"
--- #test implementation "Hello World!!!" = "Hello !!!Wdlor"
+-- #test implementation [[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 1, 6], [1, 2, 3, 4, 5, 1]] 1 = [(0, 0), (1, 4), (1, 0), (2, 5), (2, 0)]
+-- #test implementation [] 1 = []
+-- #test implementation [[], [1], [1, 2, 3]] 3 = [(2, 2)]
 -- end_def test_cases
 
 -- start_def correctness_definition

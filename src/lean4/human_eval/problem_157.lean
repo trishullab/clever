@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def right_angle_triangle(a: Nat, b: Nat, c: Nat) -> Bool"
+function_signature: "def right_angle_triangle(a: nat, b: nat, c: nat) -> bool"
 docstring: |
     Given the lengths of the three sides of a triangle. Return True if the three
     sides form a right-angled triangle, False otherwise.
@@ -65,9 +65,8 @@ sorry
 
 -- Uncomment the following test cases after implementing the function
 -- start_def test_cases
--- #test implementation ([1, 2, 2, -4]: List Int) = (-9: Int)
--- #test implementation ([0, 1]: List Int) = (0: Int)
--- #test implementation ([]: List Int) = none
+-- #test implementation 3 4 5 = true
+-- #test implementation 1 2 3 = false
 -- end_def test_cases
 
 

@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def remove_vowels(string: str) -> string"
+function_signature: "def remove_vowels(string: str) -> str"
 docstring: |
     remove_vowels is a function that takes string and returns string without vowels.
 test_cases:
@@ -70,8 +70,8 @@ sorry
 -- Uncomment the following test cases after implementing the function
 -- start_def test_cases
 -- #test implementation "" = ""
--- #test implementation "cat" = "catac"
--- #test implementation "cata" = "catac"
+-- #test implementation "cat" = "ct"
+-- #test implementation "cata" = "ct"
 -- end_def test_cases
 
 -- start_def correctness_definition

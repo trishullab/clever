@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def is_sorted(lst: List[int]) -> Bool"
+function_signature: "def is_sorted(lst: List[int]) -> bool"
 docstring: |
     Given a list of numbers, return whether or not they are sorted
     in ascending order. If list has more than 1 duplicate of the same
@@ -15,7 +15,7 @@ test_cases:
   - input: [1, 3, 2, 4, 5]
     expected_output: False
   - input: [1, 2, 3, 4, 5, 6]
-    expected_outupt: True
+    expected_output: True
   - input: [1, 2, 3, 4, 5, 6, 7]
     expected_output: True
   - input: [1, 3, 2, 4, 5, 6, 7]

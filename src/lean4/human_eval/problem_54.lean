@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def same_chars(s0: string, s1: string) -> Bool"
+function_signature: "def same_chars(s0: str, s1: str) -> bool"
 docstring: Check if two words have the same characters.
 test_cases:
   - input: ['eabcdzzzz', 'dddzzzzzzzddeddabc']
@@ -59,12 +59,12 @@ sorry
 
 -- Uncomment the following test cases after implementing the function
 -- start_def test_cases
--- #test implementation 'eabcdzzzz' 'dddzzzzzzzddeddabc' = true
--- #test implementation 'abcd' 'dddddddabc' = true
--- #test implementation 'dddddddabc' 'abcd' = true
--- #test implementation 'eabcd' 'dddddddabc' = false
--- #test implementation 'abcd' 'dddddddabce' = false
--- #test implementation 'eabcdzzzz' 'dddzzzzzzzddddabc' = false
+-- #test implementation "eabcdzzzz" "dddzzzzzzzddeddabc" = true
+-- #test implementation "abcd" "dddddddabc" = true
+-- #test implementation "dddddddabc" "abcd" = true
+-- #test implementation "eabcd" "dddddddabc" = false
+-- #test implementation "abcd" "dddddddabce" = false
+-- #test implementation "eabcdzzzz" "dddzzzzzzzddddabc" = false
 -- end_def test_cases
 
 

@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def derivative(xs: List Int) -> List Int"
+function_signature: "def derivative(xs: List[int]) -> List[int]"
 docstring: |
     xs represent coefficients of a polynomial.
     xs[0] + xs[1] * x + xs[2] * x^2 + ....
@@ -14,10 +14,6 @@ test_cases:
     expected_output: [2, 6]
 -/
 -- end_def problem_details
-
-noncomputable def check_derivative : List ℤ → List ℤ
-  | []       => []
-  | (x::rest)  => (Polynomial.eval 1 (Polynomial.derivative (Polynomial.C x * Polynomial.X ^ rest.length))) :: (check_derivative rest)
 
 -- start_def problem_spec
 def problem_spec
@@ -66,8 +62,8 @@ sorry
 
 -- Uncomment the following test cases after implementing the function
 -- start_def test_cases
--- #test implementation [3, 1, 2, 4, 5] : List Int = [1, 4, 12, 20]
--- #test implementation [1, 2, 3] : List Int = [2, 6]
+-- #test (implementation [3, 1, 2, 4, 5] : List Int) = [1, 4, 12, 20]
+-- #test (implementation [1, 2, 3] : List Int) = [2, 6]
 -- end_def test_cases
 
 -- start_def correctness_definition

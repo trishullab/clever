@@ -2,17 +2,17 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def change_base(x: Nat, base: Nat) -> String"
+function_signature: "def change_base(x: nat, base: nat) -> str"
 docstring: |
     Change numerical base of input number x to base.
     return string representation after the conversion.
     base numbers are less than 10.
 test_cases:
-  - input: (8, 3)
+  - input: [8, 3]
     expected_output: '22'
-  - input: (8, 2)
+  - input: [8, 2]
     expected_output: '1000'
-  - input: (7, 2)
+  - input: [7, 2]
     expected_output: '111'
 -/
 -- end_def problem_details
@@ -68,9 +68,9 @@ def implementation (x base: Nat) : String :=
 
 -- Uncomment the following test cases after implementing the function
 -- start_def test_cases
--- #test implementation 8 3 = '22'
--- #test implementation 8 2 = '1000'
--- #test implementation 7 2 = '111'
+-- #test implementation 8 3 = "22"
+-- #test implementation 8 2 = "1000"
+-- #test implementation 7 2 = "111"
 -- end_def test_cases
 
 -- start_def correctness_definition

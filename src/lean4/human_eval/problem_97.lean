@@ -2,20 +2,20 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def multiply(a : Int, b : Int) -> Int"
+function_signature: "def multiply(a : int, b : int) -> int"
 docstring: |
     Complete the function that takes two integers and returns
     the product of their unit digits.
     Assume the input is always valid.
     -- Note(George): I'm finding it hard to not leak the implementation here, so I opted to make the spec more convoluted.
 test_cases:
-  - input: 148, 412
+  - input: [148, 412]
     expected_output: 16
-  - input: 19, 28
+  - input: [19, 28]
     expected_output: 72
-  - input: 2020, 1851
+  - input: [2020, 1851]
     expected_output: 0
-  - input: 14, -15
+  - input: [14, -15]
     expected_output: 20
 -/
 -- end_def problem_details
@@ -72,7 +72,7 @@ sorry
 -- #test implementation 148 412 = 16
 -- #test implementation 19 28 = 72
 -- #test implementation 2020 1851 = 0
--- #test implementation 14 -15 = 20
+-- #test implementation 14 (-15) = 20
 -- end_def test_cases
 
 

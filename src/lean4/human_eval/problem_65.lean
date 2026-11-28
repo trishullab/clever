@@ -2,16 +2,16 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def circular_shift(x: Int, shift: Int) -> String"
+function_signature: "def circular_shift(x: int, shift: int) -> str"
 docstring: |
     Circular shift the digits of the integer x, shift the digits right by shift
     and return the result as a string.
     If shift > number of digits, return digits reversed.
 test_cases:
   - input: [12, 1]
-    expected_output: 21
+    expected_output: "21"
   - input: [12, 2]
-    expected_output: 12
+    expected_output: "12"
 -/
 -- end_def problem_details
 
@@ -68,8 +68,8 @@ sorry
 
 -- Uncomment the following test cases after implementing the function
 -- start_def test_cases
--- #test implementation (12 : Int) (1 : Int) = "21"
--- #test implementation (12 : Int) (2 : Int) = "12"
+-- #test implementation 12 1 = "21"
+-- #test implementation 12 2 = "12"
 -- end_def test_cases
 
 -- start_def correctness_definition

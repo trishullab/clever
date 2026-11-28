@@ -2,7 +2,7 @@ import Imports.AllImports
 
 -- start_def problem_details
 /--
-function_signature: "def modp(n: Nat, p: Nat) -> Nat"
+function_signature: "def modp(n: nat, p: nat) -> nat"
 docstring: |
     Return 2^n modulo p (be aware of numerics).
 test_cases:
@@ -11,7 +11,7 @@ test_cases:
   - input: [1101, 101]
     expected_output: 2
   - input: [0, 101]
-    expected_output: 0
+    expected_output: 1
   - input: [100, 101]
     expected_output: 1
 -/
